@@ -1,6 +1,6 @@
 # Black Box — Privacy Policy
 
-**Effective date:** November 22, 2026
+**Effective date:** November 30, 2026
 **Developer:** Fofensoft
 **Contact:** office@fofensoft.com
 
@@ -37,7 +37,8 @@ When **"Share anonymous stats"** is on, the game sends usage statistics to Unity
 Gaming Services:
 
 - how you play: runs started and finished, times, difficulty, mods, where runs end early, levels unlocked,
-  ad breaks and video offers, leaderboard views, shares and renames;
+  ad breaks and video offers, leaderboard views, shares and renames, daily reminder on/off, when the game asks
+  for a store rating, and when the "Remove ads" offer is shown, tapped, bought or fails (never payment details);
 - technical data collected by Unity Analytics: an anonymous player ID, device model, OS version, language,
   country (from the IP address) and session times.
 
@@ -58,6 +59,8 @@ Unity's policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
 The game is free. It shows **short ad breaks between Practice runs** (the first runs of each day are free) and
 **rewarded videos that you choose to watch** (for an extra Ranked try or for Practice runs without ads).
+If you buy **Remove ads** (see "Purchases" below), the game shows no ads at all and the ad services below are not
+used to show you ads.
 Ads are served through Unity LevelPlay and its ad networks, including Unity Ads and Google AdMob. To show and
 measure ads, these services may collect:
 
@@ -75,6 +78,27 @@ The ad partners process this data under their own privacy policies:
 - Unity: https://unity.com/legal/game-player-and-app-user-privacy-policy
 - LevelPlay (Unity): https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/
 - Google AdMob: https://policies.google.com/privacy
+
+## Purchases (Remove ads)
+
+The game offers one optional purchase, **Remove ads**. Payment is handled entirely by **Google Play** (Android)
+or the **App Store** (iPhone). We never see your card, bank details, billing name or address; those stay with
+Google or Apple under their own privacy policies:
+
+- Google Play: https://policies.google.com/privacy
+- Apple: https://www.apple.com/legal/privacy/
+
+When you buy or restore Remove ads, the game receives from the store only a **purchase identifier** (Google
+Play: the order ID and purchase token; App Store: the transaction ID). The game sends it to our servers (Unity
+Gaming Services, as above), which ask Google or Apple to confirm the purchase is real and then link it to your
+anonymous player ID. We keep this record to:
+
+- give you the benefits of Remove ads (no ads, more Ranked tries) and keep the leaderboards fair;
+- restore them when you reinstall the game or play on another device with the same Google or Apple account;
+- check the purchase again from time to time, and remove the benefits if it was refunded or cancelled.
+
+We keep the record for as long as your player ID exists. If you ask us to delete your data, the record is deleted
+too; you can get Remove ads back later by restoring the purchase from your Google or Apple account.
 
 ## Install attribution (AppsFlyer)
 
@@ -106,7 +130,8 @@ Black Box is not directed at children under 13. It does not knowingly collect pe
 
 ## Your rights
 
-You can ask us to access or delete the data linked to your player ID by writing to office@fofensoft.com. If you are
+You can ask us to access or delete the data linked to your player ID, including your purchase record, by writing
+to office@fofensoft.com. If you are
 in the EU/EEA or UK, you also have the right to object, to restrict processing, and to complain to your data
 protection authority.
 
