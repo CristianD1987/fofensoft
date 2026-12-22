@@ -8,6 +8,10 @@ const nextConfig: NextConfig = {
       { source: "/house-elf/terms-of-use", destination: "/house-elf/terms", permanent: true },
     ];
   },
+  async rewrites() {
+    // Standalone static page; public/ does not serve directory indexes.
+    return [{ source: "/Matei-gift", destination: "/Matei-gift/index.html" }];
+  },
   async headers() {
     return [
       {
